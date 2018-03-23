@@ -1,12 +1,12 @@
 /*复制带有万达集团的candidate_work*/<br>
-CREATE TABLE Doolala_RMS_wanda_test.candidate_work SELECT<br>
-FROM<br>
-	Doolala_RMS_all_Testing.candidate_work<br> 
-WHERE<br>
-	origin_company_name LIKE '%万达集团%';<br>
+`CREATE TABLE Doolala_RMS_wanda_test.candidate_work SELECT`<br>
+`FROM`<br>
+	`Doolala_RMS_all_Testing.candidate_work`<br> 
+`WHERE`<br>
+	`origin_company_name LIKE '%万达集团%'`;<br>
 
 -- 修改表名<br>
-ALTER TABLE wanda_test RENAME company;<br>
+`ALTER TABLE wanda_test RENAME company;`<br>
 -- 一般操作<br>
 -- 修改表名<br>
 ALTER table candidate_work CHANGE origin_company_name company_name VARCHAR(256);<br>
