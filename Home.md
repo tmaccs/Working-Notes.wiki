@@ -5,5 +5,6 @@
 * [MySQL基本语句](https://github.com/tmaccs/Working-Notes/wiki/MySQL基本语句)|[DISTINCT和GROUP-BY的区别](https://github.com/tmaccs/Working-Notes/wiki/DISTINCT和GROUP-BY的区别)
 ***
 ## Linux
+* [Linux操作](https://github.com/tmaccs/Working-Notes/wiki/Linux操作)|
 
 
