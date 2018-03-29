@@ -4,3 +4,7 @@
 ps aux | grep program_filter_word,ps -ef |grep tomcat<br>
 ps -ef|grep java|grep -v grep 显示出所有的java进程，去处掉当前的grep进程。 <br>
 ifconfig命令用于显示或设置网络设备<br>
+1. 增加虚拟内存<br>
+`$sudo dd if=/dev/zero of=/swapfile bs=1024 count=1024k`<br>
+`$sudo mkswap /swapfile`<br>
+`$sudo swapon /swapfile`<br>
