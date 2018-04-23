@@ -10,3 +10,4 @@ ifconfig命令用于显示或设置网络设备<br>
 `$sudo swapon /swapfile`<br>
 5. which python 返回python的位置 chmod -x aa.py 给文件增加权限<br>
 在py脚本头部加上 #!/usr/bin/python 即python解释器的位置 
+6. 查看端口占用 netstat -lnp或者lsof 
