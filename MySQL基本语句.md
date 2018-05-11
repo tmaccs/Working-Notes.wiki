@@ -35,3 +35,20 @@ UPDATE company set origin_name=name;<br>
 ALTER table company add duplicated_id BIGINT(20);<br>
 ALTER table company add valid TINYINT(4) DEFAULT 1;<br>
 ALTER table company add index(origin_name);<br>
+
+-- 复杂的四表联查<br>
+`select cpcpl.action_time as 'flush_time' ,`<br>
+`cu.name,`<br>
+`cpcpl.handler_id,`<br>
+`company.name,`<br>
+`cpcp.project_id,`<br>
+`cpcpl.pre_phase_type,`<br>
+`cpcpl.current_phase_type,`<br>
+`"日志" as "comment_type"`<br>
+
+`from css_project_candidate_phase_log as cpcpl`<br>
+`join css_user as cu on cu.id = cpcpl.handler_id `<br>
+`join css_project_candidate_phase as cpcp on cpcpl.p_c_pair_id = cpcp.id`<br>
+`join css_project as cp on cp.id = cpcp.project_id`<br>
+`join company on cp.company_id = company.id`<br>
+`where cpcp.candidate_id = 15`<br>
